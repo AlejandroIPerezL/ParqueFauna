@@ -1,7 +1,4 @@
-
 # Sistema de Gestión de un Parque de Fauna
-
-Proyecto desarrollado en Java aplicando Programación Orientada a Objetos, colecciones, herencia multinivel, clases abstractas, interfaces múltiples, retorno covariante y casting explícito.
 
 ## Descripción
 
@@ -41,50 +38,6 @@ Permite encontrar elementos y validar IDs repetidos de manera directa mediante s
 ### 8. ¿Cómo incorporar una nueva especie sin modificar las clases existentes?
 Creando una nueva clase concreta que extienda de la clase abstracta intermedia correspondiente, implemente solo sus interfaces reales y sobrescriba los métodos abstractos, para luego agregar su opción en el menú de `Main`.
 
-## Pruebas de funcionamiento
-
-| N.º | Caso | Entrada o acción | Resultado esperado | Resultado obtenido |### Contenido para `README.md`
-
-
-# Sistema de Gestión de un Parque de Fauna
-
-## Descripción
-
-El sistema administra un parque de fauna mediante una consola interactiva en Java aplicando Programación Orientada a Objetos. Utiliza clases abstractas, herencia multinivel, seis interfaces de capacidad, 27 especies concretas, polimorfismo, retorno covariante, `ArrayList` y `HashMap`. Permite registrar, consultar, modificar, eliminar, clasificar, alimentar, hacer descansar, duplicar animales, ejecutar actividades y visualizar estadísticas.
-
-## Compilación y ejecución en IntelliJ IDEA
-
-1. Abrir IntelliJ IDEA y seleccionar **Open** para cargar la carpeta del proyecto `ParqueFauna`.
-2. Verificar que el SDK de Java esté configurado en **File > Project Structure > Project**.
-3. Compilar el proyecto desde el menú superior en **Build > Build Project**.
-4. Abrir el archivo `src/org/example/app/Main.java`.
-5. Ejecutar el programa haciendo clic en el botón verde **Run** junto al método `main`.
-
-## Preguntas de diseño y POO
-
-### 1. ¿Qué ventajas proporciona la herencia multinivel?
-Organiza las clases en niveles desde `Animal` hasta las clases intermedias y concretas, reutilizando atributos, validaciones y comportamientos comunes sin duplicar código.
-
-### 2. ¿Por qué las capacidades son interfaces?
-Porque varias especies de distintas ramas comparten habilidades como volar, nadar o trepar, y las interfaces permiten implementar múltiples capacidades reales sin métodos vacíos.
-
-### 3. ¿Qué diferencia existe entre `extends` e `implements`?
-`extends` hereda de una sola clase padre con sus atributos y métodos, mientras que `implements` adopta uno o varios contratos de interfaz que la clase debe definir.
-
-### 4. ¿Por qué un animal puede pertenecer a varias colecciones?
-Porque el parque guarda cada animal en las colecciones generales y en cada lista de capacidad que cumpla; así una misma instancia se clasifica en varias listas sin duplicarse.
-
-### 5. ¿Qué ventaja proporciona el retorno covariante?
-Permite que el método `copia` retorne el tipo concreto de cada subclase en lugar de `Animal`, evitando conversiones manuales y conservando la independencia del objeto clonado.
-
-### 6. ¿Por qué usar `instanceof` antes de un casting?
-Para comprobar en tiempo de ejecución que el objeto corresponde al tipo o interfaz esperada y evitar excepciones de tipo `ClassCastException`.
-
-### 7. ¿Qué ventajas ofrece `HashMap` frente a `ArrayList` al buscar por ID?
-`HashMap` busca, valida y elimina por clave de forma casi instantánea, mientras que `ArrayList` necesita recorrer los elementos uno por uno.
-
-### 8. ¿Cómo incorporar una nueva especie sin modificar las clases existentes?
-Se crea una nueva clase concreta en el paquete `modelo` que extienda de la clase abstracta correspondiente, implemente sus interfaces de capacidad y sobrescriba los métodos abstractos.
 
 ## Pruebas de funcionamiento
 
